@@ -11,11 +11,11 @@
     "rebase": "hardhat run scripts/04_demo_rebase.ts --network hardhat"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "@openzeppelin/contracts-upgradeable": "^5.4.0",
-    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "@openzeppelin/hardhat-upgrades": "^4.0.1",
     "dotenv": "^16.6.1",
-    "hardhat": "^2.26.5",
+    "hardhat": "^3.8.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }
